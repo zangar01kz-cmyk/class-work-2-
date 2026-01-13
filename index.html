@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flashcard UI</title>
+
+<style>
+
+
+body{
+  background:#f7f4ef;
+  padding:40px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  gap:30px;
+}
+
+
+.all{
+  flex:2;
+  background:#fff;
+  border:2px solid #ddd;
+  border-radius:18px;
+  padding:25px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:20px;
+}
+
+
+.zak{
+  height:280px;
+  background:linear-gradient(135deg,#ff8fd8,#ffb6f0);
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.zak span{
+  background:#fff;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:12px;
+  margin-bottom:20px;
+}
+
+.zak h1{
+  font-size:32px;
+  color:#2b1c1c;
+}
+
+.zak p{
+  margin-top:15px;
+  opacity:.7;
+  font-size:14px;
+}
+
+.actions{
+  margin-top:20px;
+  display:flex;
+  gap:15px;
+}
+
+.know{
+  background:#ffd54f;
+  border:none;
+  font-weight:bold;
+}
+
+
+.stats{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.stat{
+  border-radius:18px;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border:2px solid #ddd;
+}
+
+.stat strong{
+  font-size:32px;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+
+  <div class="all">
+    <div class="top">
+      <select>
+        <option>All Categories</option>
+      </select>
+      <button>Shuffle</button>
+    </div>
+
+    <div class="zak">
+      <span>Web Development</span>
+      <h1>What does HTML stand for?</h1>
+      <p>Click to reveal answer</p>
+    </div>
+
+    <div class="actions">
+      <button class="know">I Know This</button>
+      <button>Reset Progress</button>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="stats">
+    <div class="stat blue">
+      <div>Total Cards</div>
+      <strong>40</strong>
+    </div>
+    <div class="stat green">
+      <div>Mastered</div>
+      <strong>11</strong>
+    </div>
+    <div class="stat pink">
+      <div>In Progress</div>
+      <strong>21</strong>
+    </div>
+    <div class="stat pink">
+      <div>Not Started</div>
+      <strong>8</strong>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
